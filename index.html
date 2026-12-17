@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="noindex,nofollow">
+  <title>网络安全技术 · 期末冲刺</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div id="app">
+    <aside id="sidebar" class="sidebar" aria-label="学习导航与侧栏">
+      <div class="brand">
+        <div>
+          <strong>网络安全技术</strong>
+          <span>期末冲刺 · 12.18 → 1.8</span>
+        </div>
+        <button id="closeSide" class="icon-btn mobile-only" type="button" aria-label="关闭侧栏">×</button>
+      </div>
+      <nav id="mainNav" class="main-nav" aria-label="主要功能"></nav>
+      <section class="side-section" aria-labelledby="sidePlanTitle">
+        <div class="side-heading">
+          <h2 id="sidePlanTitle">全部日程</h2>
+          <a href="#schedule" class="small-link">总览</a>
+        </div>
+        <div id="sideSchedule"></div>
+      </section>
+      <section class="side-section" aria-labelledby="sideDocTitle">
+        <div class="side-heading">
+          <h2 id="sideDocTitle">完整 PPT / 原件</h2>
+          <a href="#ppt/final" class="small-link">看课件</a>
+        </div>
+        <div id="sideDocs"></div>
+      </section>
+      <div class="side-foot">
+        纯本地离线运行；学习进度保存在此浏览器。
+        <a href="#records">导出 / 备份进度</a>
+      </div>
+    </aside>
+    <div id="overlay" aria-hidden="true"></div>
+    <div class="content">
+      <header class="topbar">
+        <button id="menuBtn" class="icon-btn menu-btn" type="button" aria-label="打开侧栏" aria-controls="sidebar" aria-expanded="false">☰</button>
+        <div id="crumb" class="crumb"></div>
+        <a href="#today" class="btn btn-small btn-ghost">回到今天</a>
+      </header>
+      <main id="main" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="hlbar" class="hlbar" role="toolbar" aria-label="高亮工具" hidden>
+    <span class="hlbar-label">高亮</span>
+    <button type="button" class="hl-color c-yellow" data-hlcolor="yellow" title="黄色" aria-label="黄色高亮"></button>
+    <button type="button" class="hl-color c-green" data-hlcolor="green" title="绿色" aria-label="绿色高亮"></button>
+    <button type="button" class="hl-color c-blue" data-hlcolor="blue" title="蓝色" aria-label="蓝色高亮"></button>
+    <button type="button" class="hl-color c-pink" data-hlcolor="pink" title="粉色" aria-label="粉色高亮"></button>
+    <button type="button" class="hl-clear" data-hlcolor="clear">清除</button>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p style="padding:24px">本页面需要启用 JavaScript 才能运行互动复习功能。</p></noscript>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
